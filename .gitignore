@@ -1,0 +1,10 @@
+# Python / Django
+venv/
+*.pyc
+__pycache__/
+.env
+
+# Frontend / React
+node_modules/
+dist/
+build/
